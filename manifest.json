@@ -1,8 +1,8 @@
 {
- "versionCode": 8,
- "versionName": "1.0.7",
- "url": "https://github.com/aircanvas-updates-eg/aircanvas-updates/releases/download/v1.0.7/AirCanvas-v1.0.7.apk",
- "sha256": "33ea750725fb99cbe309cb82e880e44f1aa02d9fc73aa42e3bc7fda8bf3dea9a",
- "size": 57162966,
- "notes": "إصلاح تقطيع الخط"
+ "versionCode": 10,
+ "versionName": "1.0.9",
+ "url": "https://github.com/aircanvas-updates-eg/aircanvas-updates/releases/download/v1.0.9/AirCanvas-v1.0.9-arm64.apk",
+ "sha256": "c3aabfb604f24f2e40bafe27d10bccadafe0d9a00766b68e1d48206cfac7572a",
+ "size": 27120172,
+ "notes": "إصلاح تجمّد القلم أثناء التأشير بالسبابة، وحجم أصغر"
 }
