@@ -1,8 +1,8 @@
 {
- "versionCode": 5,
- "versionName": "1.0.4",
- "url": "https://github.com/aircanvas-updates-eg/aircanvas-updates/releases/download/v1.0.4/AirCanvas-v1.0.4.apk",
- "sha256": "fdabd0df87665a8d88e7ee4832e1ad5b3f9b92b1d6400a9b20882c15fd422c36",
- "size": 57162966,
- "notes": "🎵 القيثارة، 🩺 لوحة تشخيص، ✓ على الفرشة المختارة"
+ "versionCode": 6,
+ "versionName": "1.0.5",
+ "url": "https://github.com/aircanvas-updates-eg/aircanvas-updates/releases/download/v1.0.5/AirCanvas-v1.0.5.apk",
+ "sha256": "bb0ec510d220b9793bf46216d48a82dccc3d584cb5eb47399751a62ef22e1329",
+ "size": 57162970,
+ "notes": "🩺 تشخيص التتبع"
 }
