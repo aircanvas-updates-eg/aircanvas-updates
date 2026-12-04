@@ -1,8 +1,8 @@
 {
- "versionCode": 7,
- "versionName": "1.0.6",
- "url": "https://github.com/aircanvas-updates-eg/aircanvas-updates/releases/download/v1.0.6/AirCanvas-v1.0.6.apk",
- "sha256": "000872b195327cb8804e381e0d77ae1b5e6d344a9bae97482ee19867e538ec9c",
- "size": 57162970,
- "notes": "شيلنا البخاخ + تشخيص أوضح"
+ "versionCode": 8,
+ "versionName": "1.0.7",
+ "url": "https://github.com/aircanvas-updates-eg/aircanvas-updates/releases/download/v1.0.7/AirCanvas-v1.0.7.apk",
+ "sha256": "33ea750725fb99cbe309cb82e880e44f1aa02d9fc73aa42e3bc7fda8bf3dea9a",
+ "size": 57162966,
+ "notes": "إصلاح تقطيع الخط"
 }
